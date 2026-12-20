@@ -19,6 +19,8 @@
 
 Try the [five-page extraction example](https://www.getfoliopress.com/blog/save-one-page-from-pdf) with the practice file to see how it works.
 
+[Print a five-sheet PDF test](https://github.com/MSohaibJamal/MSohaibJamal/blob/main/PDF-CHECKS.md) to check page rotation and catch mismatched fronts and backs when splitting a scan.
+
 - 🔭 I’m currently working on **Personal Portfolio**
 
 - 🌱 I’m currently learning **JavaScript,ReactJs,Nextjs,ExpressJs**
