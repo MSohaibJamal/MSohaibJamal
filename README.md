@@ -13,6 +13,12 @@
 
 <p align="left"> <a href="https://twitter.com/m_sohaibjamal" target="blank"><img src="https://img.shields.io/twitter/follow/m_sohaibjamal?logo=twitter&style=for-the-badge" alt="m_sohaibjamal" /></a> </p>
 
+### Featured project
+
+[**FolioPress**](https://www.getfoliopress.com/) is a collection of browser-based PDF tools I’m building. You can merge files, pick a single page from a preview, or make a scan searchable.
+
+Try the [five-page extraction example](https://www.getfoliopress.com/blog/save-one-page-from-pdf) with the practice file to see how it works.
+
 - 🔭 I’m currently working on **Personal Portfolio**
 
 - 🌱 I’m currently learning **JavaScript,ReactJs,Nextjs,ExpressJs**
